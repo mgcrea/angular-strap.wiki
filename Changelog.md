@@ -1,0 +1,19 @@
+## 0.6.0 (January 11, 2013)
+
+- **Buttons:**
+  - Added a bsButtonsCheckbox directive.
+  - Added a bsButtonsRadio directive.
+- **Modals:**
+  - Support close by keyboard.
+  - Support for inline ngTemplates.
+- **Popovers:** Fix a bug when using an empty title.
+- **Tooltips:** Drop the isolated scope.
+
+## 0.5.10 (January 7, 2013)
+
+- **Typeahead:** Support source change.
+- **Tooltips:** Add a custom isolated scope.
+
+## 0.5.10 (January 1, 2013)
+
+- **Navbars:** Added a bsNavbar directive.
