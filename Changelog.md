@@ -21,6 +21,6 @@
 - **Typeahead:** Support source change.
 - **Tooltips:** Add a custom isolated scope.
 
-## 0.5.10 (January 1, 2013)
+## 0.5.9 (January 1, 2013)
 
 - **Navbars:** Added a bsNavbar directive.
