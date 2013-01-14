@@ -9,7 +9,7 @@
   - Support close by keyboard.
   - Support for inline ngTemplates.
 - **Popovers:** Fix a bug when using an empty title.
-- **Tooltips:** Drop the isolated scope.
+- **Tooltips:** Drop the custom-isolated scope.
 
 ## 0.5.10 (January 7, 2013)
 
