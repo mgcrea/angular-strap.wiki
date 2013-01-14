@@ -1,5 +1,10 @@
  
 
+## 0.6.1 (January 14, 2013)
+
+- **Buttons:** Added support for togglers without .btn class.
+- **Popovers:** Added support for plain config objects.
+
 ## 0.6.0 (January 11, 2013)
 
 - **Buttons:**
