@@ -12,3 +12,8 @@
 > [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/navbar.js)
 
 + Plunker : http://plnkr.co/edit/aNgieZxkqdXTfOdo5UoA?p=preview
+
+## Typeahead
+> [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/typeahead.js)
+
++ Plunker : http://plnkr.co/edit/Rj6dgahkgQy7Lbsv9iPO?p=preview
