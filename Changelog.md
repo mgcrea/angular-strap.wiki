@@ -1,4 +1,7 @@
- 
+## 0.6.2 (January 17, 2013)
+
+- **Alert:** Added a new bsAlert directive.
+- **Typeahead:** Added data-min-length & data-min-length=0 support.
 
 ## 0.6.1 (January 14, 2013)
 
