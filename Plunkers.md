@@ -17,3 +17,8 @@
 > [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/typeahead.js)
 
 + Plunker : http://plnkr.co/edit/Rj6dgahkgQy7Lbsv9iPO?p=preview
+
+## Datepicker
+> [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/datepicker.js)
+
++ Plunker : http://plnkr.co/edit/kXqs23cdzQfFTn4ARwTG?p=preview
