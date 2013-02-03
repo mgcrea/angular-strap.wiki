@@ -1,3 +1,17 @@
+## 0.6.4 (February 3, 2013)
+
+- **Datepicker:** Upgraded vendor & added data-language attr.
+- **Button:** Support scope model using promises.
+- **Modal:** Added a custom data-class attribute.
+- **Popover:** Added support for a data-hide attribute.
+
+## 0.6.3 (January 25, 2013)
+
+- **Global:** Upgrade to jQuery 1.9.0 & AngularJS 1.0.4.
+- **Button:** Support button with icons.
+- **Typeahead:** Support functions as datasources.
+- **Modal:** Added support for directive data attributes configuration.
+
 ## 0.6.2 (January 17, 2013)
 
 - **Alert:** Added a new bsAlert directive.
