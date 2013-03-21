@@ -13,6 +13,11 @@
 
 + Plunker: http://plnkr.co/edit/G67eybC4zwlF1sqLH93t?p=preview
 
+## Tab
+> [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/tab.js)
+
++ Plunker: http://plnkr.co/edit/3C9vTbdhLRGo3X2Nu0yw?p=preview
+
 ## Popover
 > [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/popover.js)
 
