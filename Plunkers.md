@@ -8,6 +8,11 @@
 
 + Plunker: http://plnkr.co/edit/ywCmR5wcMpZElwE5Qk9S?p=preview
 
+## Navbar
+> [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/navbar.js)
+
++ Plunker: http://plnkr.co/edit/G67eybC4zwlF1sqLH93t?p=preview
+
 ## Popover
 > [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/popover.js)
 
@@ -17,11 +22,6 @@
 > [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/alert.js)
 
 + Plunker: http://plnkr.co/edit/WYNSPwJTKUADzmJ2CS9n?p=preview
-
-## Navbar
-> [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/navbar.js)
-
-+ Plunker: http://plnkr.co/edit/aNgieZxkqdXTfOdo5UoA?p=preview
 
 ## Typeahead
 > [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/typeahead.js)
