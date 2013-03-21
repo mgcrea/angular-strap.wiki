@@ -3,6 +3,11 @@
 
 + Plunker: http://plnkr.co/edit/xKP5PW3Dco1CczmCuuVN?p=preview
 
+## Dropdown
+> [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/dropdown.js)
+
++ Plunker: http://plnkr.co/edit/ywCmR5wcMpZElwE5Qk9S?p=preview
+
 ## Popover
 > [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/popover.js)
 
