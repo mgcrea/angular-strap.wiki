@@ -12,7 +12,7 @@ http://plnkr.co/edit/G67eybC4zwlF1sqLH93t?p=preview
 
 - Tab [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/tab.js)
 >
-http://plnkr.co/edit/3C9vTbdhLRGo3X2Nu0yw?p=preview  **[404]**
+http://plnkr.co/edit/3C9vTbdhLRGo3X2Nu0yw?p=preview
 
 - Tooltip [source](http://github.com/mgcrea/angular-strap/blob/master/src/directives/tooltip.js)
 >
