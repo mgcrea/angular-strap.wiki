@@ -1,6 +1,6 @@
 **AngularStrap** is a set of directives that enables seamless integration of Twitter Bootstrap into your AngularJS app.
 
- + [[Contributing to AngularStrap]]
+ + [Contributing to AngularStrap](https://github.com/mgcrea/angular-strap/blob/master/CONTRIBUTING.md)
  + [[Browser Compatibility]]
  + [Changelog](https://github.com/mgcrea/angular-strap/releases)
  + [[Roadmap]]
