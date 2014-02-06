@@ -1,5 +1,5 @@
 ```js
-angular.module('ngAnimate', ['ng'])
+angular.module('ngAnimate', [])
 
   .factory('$$animateReflow', ['$window', '$timeout', function($window, $timeout) {
     var requestAnimationFrame = $window.requestAnimationFrame       ||
