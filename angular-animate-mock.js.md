@@ -1,3 +1,5 @@
+The `ngAnimate` dependency can be mocked out with:
+
 ```js
 angular.module('ngAnimate', [])
 
