@@ -7,10 +7,8 @@ AngularStrap is a set of native directives that enables seamless integration of 
 ---
 
  + [Contributing to AngularStrap](https://github.com/mgcrea/angular-strap/blob/master/CONTRIBUTING.md)
- + [[Browser Compatibility]]
  + [Changelog](https://github.com/mgcrea/angular-strap/releases)
- + [[Roadmap]]
- + [[License]]
+ + [License](https://github.com/mgcrea/angular-strap/blob/master/LICENSE.md)
 
 ---
 
