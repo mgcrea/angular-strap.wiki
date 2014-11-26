@@ -4,10 +4,14 @@
 
 AngularStrap is a set of native directives that enables seamless integration of [Bootstrap 3.0+](https://github.com/twbs/bootstrap) into your [AngularJS 1.2+](https://github.com/angular/angular.js) app.
 
+---
+
  + [Contributing to AngularStrap](https://github.com/mgcrea/angular-strap/blob/master/CONTRIBUTING.md)
  + [[Browser Compatibility]]
  + [Changelog](https://github.com/mgcrea/angular-strap/releases)
  + [[Roadmap]]
  + [[License]]
+
+---
 
 For more info, be sure to checkout out the official documentation for AngularStrap [http://mgcrea.github.com/angular-strap](http://mgcrea.github.com/angular-strap).
